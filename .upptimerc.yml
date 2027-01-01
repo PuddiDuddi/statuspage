@@ -3,7 +3,7 @@ owner: PuddiDuddi # Your GitHub organization or username, where this repository 
 repo: statuspage # The name of this repository
 sites: # List of endpoints to track
   - name: Exchange Rates API
-    url: $EXCHANGE
+    url: $EXCHANGEAPI
     expectedStatusCodes:
       - 404
   - name: Irek
