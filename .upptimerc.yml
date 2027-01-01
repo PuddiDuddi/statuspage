@@ -3,14 +3,18 @@ owner: PuddiDuddi # Your GitHub organization or username, where this repository 
 repo: statuspage # The name of this repository
 sites: # List of endpoints to track
   - name: Exchange Rates API
-    url: https://exchangeapi.lostlanedeservesno.help/status
+    url: $EXCHANGE
     expectedStatusCodes:
       - 404
   - name: Irek
     url: $IREK
+  - name: NTFY
+    url: $NTFY
+  - name: MAIN
+    url: $MAIN
 status-website: # Status website (optional)
-  cname: status.lostlanedeservesno.help
+  cname: status.sraka.qpon
   name: Upptime # Status website title
-  favicon: https://screens.lostlanedeservesno.help/poopoo.ico
-  logoUrl: https://screens.lostlanedeservesno.help/poopoo.ico
+  favicon: https://screens.sraka.qpon/poopoo.ico
+  logoUrl: https://screens.sraka.qpon/poopoo.ico
   theme: dark
