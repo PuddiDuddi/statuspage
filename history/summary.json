@@ -26,7 +26,7 @@
       "2026-07-16": 43,
       "2026-08-27": 18,
       "2026-09-30": 392,
-      "2027-01-01": 1401,
+      "2027-01-01": 1402,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -83,7 +83,7 @@
     "slug": "irek",
     "status": "up",
     "uptime": "97.94%",
-    "uptimeDay": "0.47%",
+    "uptimeDay": "0.48%",
     "uptimeWeek": "54.65%",
     "uptimeMonth": "89.56%",
     "uptimeYear": "97.38%",
@@ -120,19 +120,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ntfy",
     "status": "up",
-    "uptime": "5.41%",
-    "uptimeDay": "5.41%",
-    "uptimeWeek": "5.41%",
-    "uptimeMonth": "5.41%",
-    "uptimeYear": "5.41%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 622,
     "timeDay": 622,
     "timeWeek": 622,
     "timeMonth": 622,
     "timeYear": 622,
-    "dailyMinutesDown": {
-      "2027-01-01": 6
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "MAIN",
@@ -140,18 +138,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "main",
     "status": "up",
-    "uptime": "4.86%",
-    "uptimeDay": "4.86%",
-    "uptimeWeek": "4.86%",
-    "uptimeMonth": "4.86%",
-    "uptimeYear": "4.86%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 587,
     "timeDay": 587,
     "timeWeek": 587,
     "timeMonth": 587,
     "timeYear": 587,
-    "dailyMinutesDown": {
-      "2027-01-01": 6
-    }
+    "dailyMinutesDown": {}
   }
 ]
