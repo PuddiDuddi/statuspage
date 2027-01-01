@@ -1,7 +1,7 @@
-url: $EXCHANGE
+url: $EXCHANGEAPI
 status: down
 code: 0
 responseTime: 0
-lastUpdated: 2027-01-01T23:14:39.479Z
+lastUpdated: 2027-01-01T23:21:14.596Z
 startTime: 2025-01-29T21:33:19.078Z
 generator: Upptime <https://github.com/upptime/upptime>
