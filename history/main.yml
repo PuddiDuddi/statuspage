@@ -1,7 +1,7 @@
 url: $MAIN
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2027-01-01T23:15:07.943Z
+status: up
+code: 200
+responseTime: 587
+lastUpdated: 2027-01-01T23:21:18.919Z
 startTime: 2027-01-01T23:14:55.935Z
 generator: Upptime <https://github.com/upptime/upptime>
